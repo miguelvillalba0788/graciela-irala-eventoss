@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Graciela Irala - Event Planner</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Montserrat', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-image: url('download.jpg');
+      background-size: cover;
+      background-attachment: fixed;
+      background-position: center;
+      color: #2c2c2c;
+    }
+    header {
+      background-color: rgba(243, 198, 224, 0.95);
+      padding: 30px 20px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+    header img {
+      max-width: 140px;
+      height: auto;
+      display: block;
+      margin: 0 auto 15px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.8em;
+      font-family: 'Playfair Display', serif;
+    }
+    header p {
+      font-size: 1.2em;
+      color: #4a4a4a;
+    }
+    nav {
+      background-color: rgba(212, 138, 185, 0.95);
+      padding: 12px;
+      text-align: center;
+    }
+    nav a {
+      margin: 0 12px;
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.1em;
+      transition: color 0.3s ease;
+    }
+    nav a:hover {
+      color: #fef0f8;
+    }
+    section {
+      padding: 25px;
+      background-color: rgba(255, 255, 255, 0.88);
+      margin: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    section h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2em;
+      margin-bottom: 10px;
+    }
+    .galeria {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .galeria img {
+      width: 200px;
+      margin: 10px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+      transition: transform 0.3s ease;
+    }
+    .galeria img:hover {
+      transform: scale(1.05);
+    }
+    footer {
+      background-color: rgba(243, 198, 224, 0.95);
+      text-align: center;
+      padding: 20px;
+      font-size: 0.95em;
+      color: #333;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="gra.png" alt="Logo Graciela Irala">
+    <h1>Graciela Irala</h1>
+    <p>Organización de Eventos</p>
+  </header>
+
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#nosotros">Sobre Nosotros</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#galeria">Galería</a>
+    <a href="#testimonios">Testimonios</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <section id="inicio">
+    <h2>Bienvenidos</h2>
+    <p>Convertimos tus ideas en celebraciones inolvidables. Bodas, 15 años, cumpleaños y más...</p>
+  </section>
+
+  <section id="nosotros">
+    <h2>Sobre Nosotros</h2>
+    <p>Somos un equipo apasionado por los eventos, liderado por Graciela Irala, con años de experiencia creando momentos únicos.</p>
+  </section>
+
+  <section id="servicios">
+    <h2>Servicios</h2>
+    <ul>
+      <li>Organización de eventos sociales y corporativos</li>
+      <li>Decoración temática y ambientación</li>
+      <li>Catering y bebidas</li>
+      <li>Coordinación integral</li>
+      <li>Asesoramiento personalizado</li>
+    </ul>
+  </section>
+
+  <section id="galeria">
+    <h2>Galería de Eventos</h2>
+    <div class="galeria">
+      <img src="evento1.jpg" alt="Decoración con luces y flores">
+      <img src="evento2.jpg" alt="Mesa dulce Bride to Be">
+      <img src="evento3.jpg" alt="Decoración floral elegante">
+      <img src="evento4.jpg" alt="Salón ambientado con telas">
+      <img src="evento5.jpg" alt="Evento al aire libre con mesa decorada">
+    </div>
+  </section>
+
+  <section id="testimonios">
+    <h2>Testimonios</h2>
+    <p>“Gracias Graciela por hacer de nuestro casamiento un día soñado.” - Camila & Rodrigo</p>
+    <p>“Impecable todo, la ambientación fue mágica.” - Laura F.</p>
+    <form action="#" method="post" style="margin-top:20px;">
+      <label for="nombre">Tu nombre:</label><br>
+      <input type="text" id="nombre" name="nombre" required style="width:100%; padding:8px; margin-bottom:10px;"><br>
+      <label for="mensaje">Tu experiencia:</label><br>
+      <textarea id="mensaje" name="mensaje" rows="4" required style="width:100%; padding:8px;"></textarea><br><br>
+      <button type="submit" style="padding:10px 20px; background-color:#d48ab9; color:white; border:none; border-radius:5px; cursor:pointer;">Enviar Testimonio</button>
+    </form>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p>¿Querés que tu evento sea inolvidable?</p>
+    <p>📞 WhatsApp: <a href="https://wa.me/543764159000" target="_blank">3764 15-9000</a></p>
+    <p>📧 Email: gracielairalaeventos@gmail.com</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Graciela Irala - Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
